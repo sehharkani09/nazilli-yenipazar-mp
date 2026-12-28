@@ -1,0 +1,12 @@
+{
+  "name": "nazilli-yenipazar-mp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node multiplayer.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
